@@ -1,0 +1,100 @@
+/* Styling layout variables */
+body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.game-container {
+    text-align: center;
+    background-color: #1e293b;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #f8fafc;
+}
+
+.status {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    color: #38bdf8;
+}
+
+/* 3x3 Grid Layout configuration */
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+    width: 300px;
+    height: 300px;
+    margin: 0 auto 25px auto;
+}
+
+.cell {
+    background-color: #334155;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 48px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    user-select: none;
+}
+
+.cell:hover {
+    background-color: #475569;
+}
+
+/* X marker color accent */
+.cell.X {
+    color: #ef4444;
+}
+
+/* O marker color accent */
+.cell.O {
+    color: #22c55e;
+}
+
+.reset-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.reset-btn:hover {
+    background-color: #0369a1;
+}
+
+.cell {
+    background-color: #1e293b;
+    border: 2px solid #38bdf8; /* Sharp blue grid lines */
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 48px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+    transition: all 0.2s ease;
+}
